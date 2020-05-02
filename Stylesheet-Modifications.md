@@ -1,0 +1,44 @@
+In this project we are using SCSS as the CSS preprocessor, which will be explained below as will what I think we should do with the design of the site. But feel free to submit pull requests with whatever you happen to think looks good and I will integrate it barring it being something that breaks the site. 
+
+## CSS Preprocesors
+One of the things that plagues many about CSS is not the layout of the page, the margins nor even the padding, its that it lacks many of the powerful features of other programming languages and requires redundant amounts of rewriting the same properties to make a consistent website front end across various classes, ids and element tags. Variables would enable the value to be defined once then called each time that value was needed within the code of the stylesheet. 
+### Enter Preprocessors 
+Preprocessors allow for exactly what it sounds like, processing before the CSS is rendered by a website. Essentially a program, called a file watcher, or a terminal command cause the files written in the preprocessing script to be turned into CSS, replacing the variables called with their values and turning the preprocessor markup into the CSS the browser can read. This is another task **Gatsby** is handling for us with a *plugin* and something that **Webstorm** does automatically for the user if affirmed to do so when opening a file in that markup. 
+
+Several preprocessors exist for CSS, we are using the most commonly used of the bunch that is called SCSS/SASS primarily due to its CSS like syntax and optimization to function essentially as a stand in for CSS that makes it relatively easy to dive into. 
+
+### SCSS/SASS Are Actually Two Separate MarkUps
+While related and developed by the same people, SASS and SCSS are actually different markups that vary in the syntax that is used. SASS uses Yaml like syntax that determines relationships and nesting by indentation. This makes copy-pasting a real nightmare, at least in my experience, so we are using SCSS which uses curly braces to determine those relationships and otherwise is entirely synonymous with the workflow of CSS and its syntax which makes for a really smooth development experience for those who have some knowledge of CSS.
+
+### The Power of Nesting
+SCSS has a distinct advantage over CSS in terms of nesting and insuring inheritance of various traits. Selectors may be nested inside of one another, which means that if you have a body selector you could put the main selector within it. This would mean all of the rules of body would be applied to any main tag found within the body. Below is a figure to illuminate the difference and the power of SCSS 
+```css
+li{
+font-family: monospace;
+background: #343a40
+}
+li a{
+  color: #fafafa;
+   font-weight:400;
+}
+li a:hover{
+  color: #6FFFFF;
+    font-weight: 900;
+}
+```
+
+```scss
+//SCSS 
+li{
+font-family: monospace;
+background: #343a40
+   a {
+   color: #fafafa;
+   font-weight:400;
+   }
+  a:hover{
+   color: #6FFFFF;
+    font-weight: 900;
+  }
+}
+```
