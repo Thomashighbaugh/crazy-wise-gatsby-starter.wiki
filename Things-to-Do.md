@@ -4,6 +4,8 @@ So if you have a development version of the site running locally or you are usin
 
 - [ ] **Find graphics for the site that we can use on the front page, additional pages**
 - [ ] **Stylesheet Modifications** [More on This](https://github.com/Thomashighbaugh/g5-Blog-CCLife/wiki/Stylesheet-Modifications)
-- [ ] **Write dummy articles**
+- [ ] **Write dummy articles** [More on This](https://github.com/Thomashighbaugh/g5-Blog-CCLife/wiki/Dummy-Articles)
 - [ ] **Write the ReadMe.md**
-- [ ] **rename components within directories to index to conform with standard practice in industry** 
+- [x] **Rename components within directories to index to conform with standard practice in industry** 
+- [ ] **Set up CMS**
+
