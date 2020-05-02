@@ -29,3 +29,8 @@ Here are some ideas for things you may want to write articles about
 - Should you go to a 4 year or just get an AA/AS 
 - Certification alternatives to 4 years
 - Campus life at community colleges 
+
+## Page Content
+We also need some content for our pages, which are a little on the barren waste side so here are the pages we need content for
+- [ ] about
+- [ ] Index/Home
