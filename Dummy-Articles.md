@@ -4,6 +4,8 @@ We need to create some content for the blog itself. You do not need to set anyth
 - [Introduction](#Introduction-to-Markdown)
 - [Editors](#Editors) 
 - [Topic Suggestions](#Topic-Suggestions)
+- [Page Content](#Page-Content)
+- [README Content](#README-Content)
 
 ## Introduction to Markdown
 Markdown is essentially a wrapper around some HTML functions, in fact you are able to use HTML within it. I use it quite a bit, now that I am practiced with it, for a range of purposes of note taking, writing documents and writing the ubiquitos README.md files that are in every single Markdown file. The syntax is pretty straight forward and its pretty easy to learn. [Here is a link to Github's explanation of their Markdown 'flavor'](https://guides.github.com/features/mastering-markdown/). 
@@ -34,3 +36,6 @@ Here are some ideas for things you may want to write articles about
 We also need some content for our pages, which are a little on the barren waste side so here are the pages we need content for
 - [ ] about
 - [ ] Index/Home
+
+## README Content
+Another one of my scripts I often use is a README template, which I have occupying the place of the site's README. While this doesn't have to be written out, it still gives the instructor a hint as to the features and other aspects of the code that she should pay attention to and enables us to direct her attention towards those aspects of the site we find most worthy. The template makes it clear what should go where, though you are free to change it just be sure to also adjust the table of contents accordingly!
