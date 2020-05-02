@@ -1,7 +1,7 @@
 In this project we are using SCSS as the CSS preprocessor, which will be explained below as will what I think we should do with the design of the site. But feel free to submit pull requests with whatever you happen to think looks good and I will integrate it barring it being something that breaks the site. 
 
 ##Table Of Contents
-[CSS PREPROCESSORS](#CSS Preprocessors)
+[CSS PREPROCESSORS](#CSS-Preprocessors)
 
 
 ## CSS Preprocesors
