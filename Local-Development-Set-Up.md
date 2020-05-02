@@ -55,3 +55,4 @@ Now another whole mess of dialog will flash by at light speed and it should have
 ![Successfully render](./images/success.png)
 Now assuming it said success, scroll up slightly in the terminal and click the hyperlink which should open your default browser to a locally rendered version of the site. If the link does nothing, then navigate to http://localhost:8000 (not 800/___graphql) and you should see something along the lines of this:
 
+![Site Right Now](https://raw.githubusercontent.com/Thomashighbaugh/g5-Blog-CCLife/master/docs/images/site.png)
