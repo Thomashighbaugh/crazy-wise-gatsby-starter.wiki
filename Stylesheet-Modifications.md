@@ -64,3 +64,24 @@ The order that the `_all.scss` files are called is such that the variables are i
 | layout | styles for the aspects of the site that are consistent across the site like header, footer, etc |
 | pages | styles specific to a page or type of page |
 | vendors | imports libraries written by other teams, other than normalize | 
+
+### Creating New Files Checklist
+#### Before You Begin 
+- [ ] Familiarize yourself with the order things are imported
+- [ ] Check out SCSS/SASS' features [here](https://sass-lang.com/)
+- [ ] Make sure no rules already exist for what you are styling 
+- [ ] Look within the JS to see if the thing you are trying to style has a class or id that would specifically target it
+- [ ] Is it something a bootstrap class could do better? Checkout [Bootstrap's Documentation](https://getbootstrap.com/docs/4.4/components/alerts/) first. 
+
+##### While Styling
+- [ ] Use variable values when necessary
+- [ ] Consider making variables if you use the same value over and over 
+
+##### After You Finish
+- [ ] add it to the `_all.scss` file 
+- [ ] test it by running the development server 
+
+## Additional Considerations 
+- For purposes of responsiveness, I ask that you use `rem` units or percentages within the SCSS for sizing purposes as they scale the best of the units available. 
+- We are using both Bulima and Bootstrap to simplify a lot of the styling and layout aspects of the site, make sure that you try to first use these powerful external libraries if at all possible for purposes of debugging should your changes have unexpected consequences. 
+
