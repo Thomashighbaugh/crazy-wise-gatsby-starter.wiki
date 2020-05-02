@@ -2,7 +2,8 @@ In this project we are using SCSS as the CSS preprocessor, which will be explain
 
 ##Table Of Contents
 
-- [CSS PREPROCESSORS](#CSS-Preprocessors)
+- [CSS Preprocessors](#CSS-Preprocessors)
+- [Layout of Project Stylesheet](#Layout-of-Project-Stylesheet)
 
 
 ## CSS Preprocesors
@@ -48,4 +49,4 @@ background: #343a40
 }
 ```
 
-## Layout Of The Project's Stylesheet
+## Layout of Project Stylesheet
