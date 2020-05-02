@@ -1,5 +1,9 @@
 In this project we are using SCSS as the CSS preprocessor, which will be explained below as will what I think we should do with the design of the site. But feel free to submit pull requests with whatever you happen to think looks good and I will integrate it barring it being something that breaks the site. 
 
+##Table Of Contents
+[CSS PREPROCESSORS](#CSS Preprocessors)
+
+
 ## CSS Preprocesors
 One of the things that plagues many about CSS is not the layout of the page, the margins nor even the padding, its that it lacks many of the powerful features of other programming languages and requires redundant amounts of rewriting the same properties to make a consistent website front end across various classes, ids and element tags. Variables would enable the value to be defined once then called each time that value was needed within the code of the stylesheet. 
 ### Enter Preprocessors 
@@ -43,4 +47,4 @@ background: #343a40
 }
 ```
 
-## Layout Of The __TOC__
+## Layout Of The Project's Stylesheet
