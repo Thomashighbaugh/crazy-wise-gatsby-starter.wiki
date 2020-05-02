@@ -1,10 +1,3 @@
---- 
-title: Local Development 
-
---- 
-
-# Local Development
-
 So in order to help, you have to be able to work on the thing right? Well don't worry I can walk you through the basics of that process. Your work flow may look different depending on your code editor but I will try to make this as IDE-agnostic as is possible.
 
 I am going to assume you are using a system with BASH on it in some capacity. I know little of the Windows-Linux dark arts that is the Linux Subsystem on Windows but from what I have heard it provides a command line which is 99% likely to be BASH (or ZSH which won't make a difference in these instructions, I run ZSH actually)
