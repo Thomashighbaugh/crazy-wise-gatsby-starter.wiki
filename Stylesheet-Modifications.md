@@ -50,3 +50,13 @@ background: #343a40
 ```
 
 ## Layout of Project Stylesheet
+
+This project's stylesheet is scaffold prepared by a [BASH shell script I wrote](https://github.com/Thomashighbaugh/dotfiles/tree/master/bin) that creates a series of directories based on the content they style or their origin. Each directory has a file named `_all.scss` that imports the other files within that directory. If you add files to a directory, you will need to import them within the `_all.scss` file of that directory for them to have any effect and in case of contradictory rules, the later one called will be the one displayed over the others (like CSS or any scripting language). Each of these all files is then imported into the `main.scss` file which is itself called by the application through the `Layout` component. This strategy is called `nesting` and is the workflow I have tended to prefer in using CSS and now its various preprocessors primarily because of its organizational pattern and universal application, which is the whole point of using variables within SCSS. 
+
+The order that the `_all.scss` files are called is such that the variables are imported before they are called, thus we do not need to include import statements in the other scss files, which most IDEs will complain about but it is fully functional this way. This is known as implicit importing.
+
+### Directory of Directories
+| Directory Name | What It Does   |
+|----------------x----------------|
+| Base | This is where normalize is called in to reset the browser defaults and can hold generalized stylesheets while you are parsing the selectors into the other directories within their own files |
+| components | for styles relating to react components, or specific aspects of the site not handled better elsewhere | 
