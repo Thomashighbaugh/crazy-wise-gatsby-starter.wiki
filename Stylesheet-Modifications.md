@@ -1,6 +1,6 @@
 In this project we are using SCSS as the CSS preprocessor, which will be explained below as will what I think we should do with the design of the site. But feel free to submit pull requests with whatever you happen to think looks good and I will integrate it barring it being something that breaks the site. 
 
-##Table Of Contents
+## Table Of Contents
 
 - [CSS Preprocessors](#CSS-Preprocessors)
 - [Layout of Project Stylesheet](#Layout-of-Project-Stylesheet)
@@ -57,6 +57,6 @@ The order that the `_all.scss` files are called is such that the variables are i
 
 ### Directory of Directories
 | Directory Name | What It Does   |
-|----------------x----------------|
+| -------------- | -------------- |
 | Base | This is where normalize is called in to reset the browser defaults and can hold generalized stylesheets while you are parsing the selectors into the other directories within their own files |
 | components | for styles relating to react components, or specific aspects of the site not handled better elsewhere | 
