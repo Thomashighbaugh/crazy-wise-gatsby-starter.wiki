@@ -58,5 +58,9 @@ The order that the `_all.scss` files are called is such that the variables are i
 ### Directory of Directories
 | Directory Name | What It Does   |
 | -------------- | -------------- |
-| Base | This is where normalize is called in to reset the browser defaults and can hold generalized stylesheets while you are parsing the selectors into the other directories within their own files |
+| base | This is where normalize is called in to reset the browser defaults and can hold generalized stylesheets while you are parsing the selectors into the other directories within their own files |
 | components | for styles relating to react components, or specific aspects of the site not handled better elsewhere | 
+| helpers | for variables and other universal values called elsewhere by the SCSS like mixins for responsiveness |
+| layout | styles for the aspects of the site that are consistent across the site like header, footer, etc |
+| pages | styles specific to a page or type of page |
+| vendors | imports libraries written by other teams, other than normalize | 
