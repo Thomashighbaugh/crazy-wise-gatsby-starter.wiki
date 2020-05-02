@@ -2,8 +2,8 @@ So if you have a development version of the site running locally or you are usin
 
 ## TASKS
 
-[ ] **Find graphics for the site that we can use on the front page, additional pages**
-[ ] **Stylesheet Modifications **
-[ ] **Write dummy articles **
-[ ] **Write the ReadMe.md **
-[ ] **rename components within directories to index to conform with standard practice in industry** 
+- [ ] **Find graphics for the site that we can use on the front page, additional pages**
+- [ ] **Stylesheet Modifications **
+- [ ] **Write dummy articles **
+- [ ] **Write the ReadMe.md **
+- [ ] **rename components within directories to index to conform with standard practice in industry** 
